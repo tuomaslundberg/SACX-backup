@@ -2,7 +2,7 @@
 explanations
 __pycache__
 results
-keywords
+keywords*
 logs
 cache
 error*
@@ -12,7 +12,7 @@ tests
 test*
 test*.sh
 todo
-*_test
+*test
 visualisations
 checkpoints
 data

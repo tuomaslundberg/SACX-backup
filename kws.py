@@ -5,10 +5,11 @@ import time
 from argparse import ArgumentParser, ArgumentDefaultsHelpFormatter
 import sys
 from numpy.core.defchararray import title
-from numpy.core.numeric import NaN
+#from numpy.core.numeric import NaN
 import pandas as pd
 import warnings
 import json
+import re
 import matplotlib.pyplot as plt
 import os
 
@@ -19,7 +20,7 @@ csv.field_size_limit(sys.maxsize)
 
 
 # HYPERPARAMETRES
-WORDS_PER_DOC = 100
+WORDS_PER_DOC = 200
 NUMBER_OF_KEYWORDS = 40
 SELECTION_FREQ = 0.6
 STD_THRESHOLD = 0.2
@@ -64,13 +65,22 @@ def preprocess(data, options):
     Remove errors in data.
     """
     data['token'] = data['token'].str.lower()
-    data['token'] = data['token'].str.replace('[^\w\s]','')
-    data.replace("", NaN, inplace=True)   # for empty words, removed right next below
+    # Remove special characters. NB: regex substitution crashes unless
+    # the whole of data['token'] are strings. That's the reason for this messy
+    # implementation. Also note that some special characters are retained to
+    # not destroy some forms of tokens, e.g. "let's", "</s>", "spider-man" etc.
+    data['token'] = (
+        data['token']
+        .fillna("")  # Replace possible NaNs with empty strings
+        .astype(str) # Ensure all values are strings
+        .apply(lambda x: re.sub(r"[^-\w\s'’/<>]", "", x))  # Apply regex clean
+    )
+    data.replace("", np.nan, inplace=True)   # for empty words, removed right next below
     data.dropna(axis=0, how='any', inplace=True)
     data = data[data.pred != "None"]
     # remove documents with uncertain predictions TODO: This will work once explain.py saves in the right format
-    #data["certainty"] = data['probs'].apply(lambda x: max(eval(x)))
-    #data = data[data.certainty >= options.prediction_th]
+    data["certainty"] = data['probs'].apply(lambda x: max(eval(x)))
+    data = data[data.certainty >= options.prediction_th]
     return data[['id', 'label', 'pred', 'token', 'score']]
 
 def read_data_csv(data_name, options, delim="\t"):
@@ -101,13 +111,15 @@ def class_frequencies(data):
     """
     Calculate mean, std of scores and number of sources, and add them to the dataframe
     """
-    l = data.groupby(['token','pred'])['label'].unique()
+	# Explode to unwrap nested list created by Pandas here for some reason
+    l = data.groupby(['token','pred'])['label'].unique().explode()
     a = data.groupby(['token','pred'])['score'].unique()
     b = data.groupby(['token','pred'])['score'].mean()
     b2 = data.groupby(['token','pred'])['score'].std(ddof=0)
     c = data.groupby(['token','pred'])['source'].unique()
+    d = data.groupby(['token','pred'])['id'].unique().apply(list)
 
-    return pd.concat([l.to_frame(), a.to_frame(), b.to_frame().add_suffix("_mean"), b2.to_frame().add_suffix("_std"), c.to_frame()],axis=1)
+    return pd.concat([l.to_frame(), a.to_frame(), b.to_frame().add_suffix("_mean"), b2.to_frame().add_suffix("_std"), c.to_frame(), d.to_frame()],axis=1)
 
 
 def flatten(t):
@@ -140,10 +152,12 @@ def read_files(options):
             #print(f'Error reading {filename}', flush=True)
             #continue
         
-            # for each document-label pair, choose best scoring tokens
+            # Filter out tokens without any letters => remove years, punctuation, quotation marks...
+            df = df[df['token'].apply(lambda x: any([y.isalpha() for y in x]))]
+			# for each document-label pair, choose best scoring tokens
             df = choose_n_best(df, options.words_per_doc)
             # add a source tag for each;
-            df['source'] = "".join(filename.split("/")[-1])
+            df['source'] = "/".join(filename.split("/")[-3:])
             # collect it
             df_list.append(df)
 
@@ -174,23 +188,31 @@ def extract_keywords(options):
     
     # read all files with id, token, label, pred, score, logits
     df_full, num_files = read_files(options)
-    num_files=10
-    print("Set num files to 10 due to sharding. Remove this if accidentally left in. TODO")
-    df_full["pred"].apply(lambda x: list(map(str, eval(x))))
-    df_full["label"].apply(lambda x: list(map(str, eval(x))))
     labels = df_full.pred.unique()
     print("Found labels are: ", labels)
-    # Filter out tokens without any letters => remove years, punctuation, quotation marks... TODO: maybe before choose n??
-    df_full = df_full[df_full['token'].apply(lambda x: any([y.isalpha() for y in x]))] 
     print(f'size of data before other calculations is {len(df_full)}')
 
     # limit the analysis for correct classifications or false classifications (default: no limitation):
     if options.style=="exact":
-        df_full = df_full[df_full.apply(lambda x: x.pred==x.label, axis=1)]
+        df_full = df_full[df_full.apply(
+            # label and pred contain the same exact set of predictions
+            lambda x: set(eval(x.label)) == set(eval(x.pred)),
+            axis=1
+        )]
     elif options.style=="contains":
-        df_full = df_full[df_full.apply(lambda x: x.pred[1:-2] in x.label, axis=1)]
+        df_full = df_full[df_full.apply(
+            # the intersection of pred and label is non-empty
+            # i.e. there is at least one correct label in pred
+            lambda x: bool(set(eval(x.label)) & set(eval(x.pred))),
+            axis=1
+        )]
     elif options.style=="false_classf":
-        df_full = df_full[df_full.apply(lambda x: x.pred[1:-2] not in x.label, axis=1)]
+        df_full = df_full[df_full.apply(
+            # the intersection of pred and label is empty
+            # i.e. none of the predictions are correct
+            lambda x: not bool(set(eval(x.label)) & set(eval(x.pred))),
+            axis=1
+        )]
     # Next, get statistic of scores for each word-prediction pair
     # for example:
     # token       label   score        source

@@ -1,0 +1,4 @@
+en exact 0.4
+fr exact 0.4
+ur exact 0.4
+zh exact 0.4
