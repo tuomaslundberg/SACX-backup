@@ -1,0 +1,29 @@
+lang  reg   beg-only  mid-only  end-only
+en    IN          47        35        42
+en    NA          47        26        23
+en    OP          33        22        32
+en    HI          79        36        45
+en    IP          27        44        29
+en    MT          24        23        38
+en    SP           4        13         5
+en    ID          35        35        60
+fi    IN          60        39        42
+fi    NA          51        28        32
+fi    OP          36        17        32
+fi    HI          60        25        29
+fi    IP          28        30        33
+fi    MT          37        31        37
+fi    SP           0         6         1
+fi    ID         117        37        58
+fr    IN          45        32        37
+fr    NA          30        23        28
+fr    OP          37        25        32
+fr    HI          70        20        35
+fr    IP          27        29        31
+fr    MT          33        28        43
+fr    SP           7        11         6
+fr    ID           0         4        56
+
+en: beginning-only 296 (37%), middle-only 234 (29%), end-only 274 (34%)  [n=804]
+fi: beginning-only 389 (45%), middle-only 213 (25%), end-only 264 (30%)  [n=866]
+fr: beginning-only 249 (36%), middle-only 172 (25%), end-only 268 (39%)  [n=689]

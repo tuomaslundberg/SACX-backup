@@ -4,6 +4,8 @@ __pycache__
 results
 keywords*
 logs
+slurm-logs
+*.log
 cache
 error*
 mlruns

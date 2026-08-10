@@ -272,7 +272,7 @@ def explain_and_save_documents(dataset, model, tokenizer, options):
 
             # do a prediction and explanation
             #try:
-            target_full, aggregated, probs = explain(key, txt, model, tokenizer, options, int_bs=options.int_batch_size)
+            target_full, aggregated, probs = explain(key, txt, model, tokenizer, options, int_bs=options.int_batch_size, n_steps=options.n_steps)
             #print(f"full target is {target_full}", flush=True)
             if target_full != None:
                 # for all labels, tokens, and their agg scores: save a line in the document

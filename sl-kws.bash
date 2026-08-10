@@ -1,7 +1,6 @@
 #!/bin/bash
 
 #SBATCH --job-name=kws
-#SBATCH --account=project_462000353
 #SBATCH --time=06:00:00
 #SBATCH --partition=small
 #SBATCH --cpus-per-task=4
@@ -11,6 +10,7 @@
 #SBATCH --output=slurm-logs/array_%A_%a.out
 #SBATCH --error=slurm-logs/array_%A_%a.err
 #SBATCH --array=0-31
+source ~/lumi-env.sh
 
 # If run without sbatch, invoke here
 if [ -z "$SLURM_JOB_ID" ]; then

@@ -169,10 +169,10 @@ def wrap_label_encoding(options):
 def wrap_tokenizer(tokenizer):
     def encode_dataset(d):
         try:
-            output = tokenizer(d['text'], padding = True, max_length=512, return_tensors="pt").to("cuda")
+            output = tokenizer(d['text'], padding = True, truncation=True, max_length=2048, return_tensors="pt").to("cuda")
             return output
         except:     #for empty text
-            output = tokenizer(" ", padding = True, max_length=512, return_tensors="pt").to("cuda")
+            output = tokenizer(" ", padding = True, truncation=True, max_length=2048, return_tensors="pt").to("cuda")
             return output
 
     return encode_dataset

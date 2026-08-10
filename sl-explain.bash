@@ -1,6 +1,5 @@
 #!/bin/bash
 #SBATCH --job-name=zh-explain
-#SBATCH --account=project_462000353
 #SBATCH --time=00:15:00
 #SBATCH --partition=dev-g
 #SBATCH --cpus-per-task=2
@@ -10,6 +9,7 @@
 #SBATCH --ntasks-per-node=1
 #SBATCH -o logs/%j.out
 #SBATCH -e logs/%j.err
+source ~/lumi-env.sh
 
 rm -f logs/current_${SLURM_JOB_NAME}.err
 rm -f logs/current_${SLURM_JOB_NAME}.out

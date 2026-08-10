@@ -1,0 +1,247 @@
+
+==============================================================================
+### EN
+==============================================================================
+
+-- IN  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 302 | pervasive(3/3) 120 (40%) | partial(2/3) 58 | position-specific(1/3) 124
+   pervasive also in full-doc list: 65/120 (54%)
+   PERVASIVE top 25: abstract, appointed, references, employed, article, characters, authors, writers, allowing, diagnosis, sufficient, depth, let’s, instruction, introduction, philosophy, identification, summary, photography, acquisition, existence, writer, architecture, words, notes
+   BEGINNING-only top 12: episode, here’s, contents, nowadays, discusses, phenomenon, definitions, bound, entrepreneurs, excellence, descriptions, traits
+   MIDDLE-only top 12: identifies, actors, liver, associate, originally, versions, implies, you'll, painting, i’m, functions, syndrome
+   END-only top 12: therapies, disclaimer, yes, litigation, gov, conclusion, html, legacy, associates, mentioned, methodology, question
+
+-- NA  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 288 | pervasive(3/3) 120 (42%) | partial(2/3) 72 | position-specific(1/3) 96
+   pervasive also in full-doc list: 86/120 (72%)
+   PERVASIVE top 25: blog, post, said, yesterday, comment, writer, added, comments, photos, readers, photo, friday, says, today, news, thursday, adds, posts, explains, winning, announced, wednesday, monday, posted, saturday
+   BEGINNING-only top 12: blogger, blogging, blogs, writers, jan, week’s, posting, appointed, bbc, baseball, existence, architecture
+   MIDDLE-only top 12: yards, beer, smile, surprise, discovered, museum, chairman, lunch, scott, mrs, minutes, mentioned
+   END-only top 12: concluded, bridge, scene, crew, videos, media, johnson, highlight, mike, match, rise, highlights
+
+-- OP  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 278 | pervasive(3/3) 131 (47%) | partial(2/3) 60 | position-specific(1/3) 87
+   pervasive also in full-doc list: 78/131 (60%)
+   PERVASIVE top 25: review, reviews, blog, post, writers, writer, album, episode, book, reader, comment, readers, recommend, novel, comments, article, matthew, bible, allowing, product, author, stars, narrative, performance, shame
+   BEGINNING-only top 12: yesterday, october, april, november, folks, recent, morning, dear, guide, writing, recently, list
+   MIDDLE-only top 12: verse, deserve, nobody, ideal, collection, argument, facts, sorry, service, ok, customers, designed
+   END-only top 12: rating, amen, corruption, wise, tips, authors, drama, reminds, magazine, artist, piece, pastor
+
+-- HI  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 331 | pervasive(3/3) 98 (30%) | partial(2/3) 73 | position-specific(1/3) 160
+   pervasive also in full-doc list: 64/98 (65%)
+   PERVASIVE top 25: recipe, tips, instructions, guide, note, steps, step, method, try, ways, below, read, how, remember, before, add, option, follow, here, set, begin, apply, should, it’s, next
+   BEGINNING-only top 12: we, found, getting, home, taking, making, better, i, give, few, my, lot
+   MIDDLE-only top 12: settings, prepare, write, choice, prevent, appropriate, leave, generally, room, creating, additional, starting
+   END-only top 12: advice, tip, ingredients, finally, techniques, mix, helpful, useful, fun, carefully, cases, popular
+
+-- IP  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 290 | pervasive(3/3) 120 (41%) | partial(2/3) 70 | position-specific(1/3) 100
+   pervasive also in full-doc list: 84/120 (70%)
+   PERVASIVE top 25: book, today, contact, clients, product, prices, price, customers, affordable, client, experts, ideal, offer, offers, solution, exclusive, benefits, guarantee, amazing, solutions, why, shop, call, brand, advantage
+   BEGINNING-only top 12: author, sale, stock, incredible, we’ve, course, recommend, days, reasons, master, platform, destination
+   MIDDLE-only top 12: original, huge, etc, therefore, standard, problems, material, com, explore, believe, art, durable
+   END-only top 12: consultation, appointment, specialist, booking, guaranteed, pricing, we’ll, packages, package, proven, provider, perfectly
+
+-- MT  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 274 | pervasive(3/3) 137 (50%) | partial(2/3) 52 | position-specific(1/3) 85
+   pervasive also in full-doc list: 87/137 (64%)
+   PERVASIVE top 25: winning, customer, mobile, video, device, app, post, website, software, quality, phone, application, internet, casinos, service, price, casino, brand, product, data, technology, customers, advantage, individual, professional
+   BEGINNING-only top 12: via, requirements, improve, penis, sort, betting, training, single, latest, choose, list, sale
+   MIDDLE-only top 12: viagra, canada, series, study, course, drugs, additional, completely, certainly, state, whole, quite
+   END-only top 12: user, solution, enterprise, policy, european, china, version, collection, difference, digital, english, code
+
+-- SP  (stable per segment: 159/195/186)
+   union 206 | pervasive(3/3) 150 (73%) | partial(2/3) 34 | position-specific(1/3) 22
+   pervasive also in full-doc list: 125/150 (83%)
+   PERVASIVE top 25: tell, yes, you, talk, what, say, your, feel, us, experience, how, do, think, story, i’ve, did, am, working, about, i’m, yeah, like, since, why, well
+   BEGINNING-only top 12: career, today, her, she
+   MIDDLE-only top 12: what’s, anything, long, course, play, point, use, comes, help, support, done, everything
+   END-only top 12: thank, next, future, best, day
+
+-- ID  (stable per segment: 105/200/200)
+   union 295 | pervasive(3/3) 45 (15%) | partial(2/3) 120 | position-specific(1/3) 130
+   pervasive also in full-doc list: 45/45 (100%)
+   PERVASIVE top 25: question, think, i'm, sure, help, like, am, really, my, i, would, good, also, it's, should, could, see, here, then, any, want, there, have, well, me
+   BEGINNING-only top 12: been, all, even, time, for, be, how, out, from, make, one, they
+   MIDDLE-only top 12: love, hope, believe, reason, though, using, show, years, let, don’t, didn’t, something
+   END-only top 12: luck, yeah, pm, advice, wow, questions, hey, game, personally, comments, ok, mention
+
+-- LY: SKIPPED (missing: -, empty: ['beginning', 'middle', 'end'])
+
+==============================================================================
+### FI
+==============================================================================
+
+-- IN  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 324 | pervasive(3/3) 93 (29%) | partial(2/3) 90 | position-specific(1/3) 141
+   pervasive also in full-doc list: 55/93 (59%)
+   PERVASIVE top 25: syntynyt, yhteystiedot, tietojen, helsingissä, henkilötietoja, nimellä, yksikkö, vaihtelee, syntyi, suhde, laitos, toteaa, toimenpiteitä, ohjeet, tavoitteena, tekijöitä, löytyvät, luvun, oikeuden, yhdistys, työskentelee, toiminnasta, päätöksen, pyritään, kokemus
+   BEGINNING-only top 12: properly, tausta, ilmiö, ominaisuuksien, function, opt-out, as, lasketaan, necessary, peräisin, these, yrityksiä
+   MIDDLE-only top 12: record, used, this, store, set, months, velvollisuus, cookielawinfo-checbox-others, gdpr, to, cookielawinfo-checkbox-necessary, liitto
+   END-only top 12: tehtävästä, etc, functionalities, henkilötiedot, evästeitä, advertisement, julkaisuja, osoite, lisätietoa, yrityksille, evästeiden, riippumatta
+
+-- NA  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 296 | pervasive(3/3) 119 (40%) | partial(2/3) 66 | position-specific(1/3) 111
+   pervasive also in full-doc list: 53/119 (45%)
+   PERVASIVE top 25: toteaa, ottelussa, sanoo, kertoo, ottelua, kommentoi, ajattelin, ottelun, johtaja, blogissa, pääsimme, blogin, blogiin, lähdin, viikolla, blogi, keskiviikkona, vietimme, päätimme, arvioi, viikonloppu, kertoi, ehdin, ottelu, blogini
+   BEGINNING-only top 12: otteluun, haastattelussa, maanantai, ihmettelin, kuvittelin, kansanedustaja, törmäsin, lauantai, sunnuntai, käsiteltiin, jatkoimme, löysimme
+   MIDDLE-only top 12: suomeksi, pelaaja, laitoin, valitsin, muistutti, toukokuun, päätöksen, syyskuun, yllätti, halusimme, taisin, kirjoitan
+   END-only top 12: kommentti, uutishuoneessa, blogspot, kirjoittaja, suunnitelmia, kommentit, postauksia, yötä, instagramissa, kerrottiin, jussi, marraskuun
+
+-- OP  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 281 | pervasive(3/3) 123 (44%) | partial(2/3) 73 | position-specific(1/3) 85
+   pervasive also in full-doc list: 55/123 (45%)
+   PERVASIVE top 25: suosittelen, elokuva, raamatun, elokuvan, jeesus, teksti, esimerkki, jumala, uskon, kirjassa, kirja, kuulostaa, tarina, mieltä, jumalan, kiitos, huono, helsingin, suomi, kirjoittaa, mielestäni, tarinan, kirjan, suomalaiset, aikoina
+   BEGINNING-only top 12: viikolla, viikon, sanotaan, luin, näkökulmasta, perustuu, kävi, kertaa, olemme, toisin, saavat, näkee
+   MIDDLE-only top 12: tarinaa, päinvastoin, parhaimmillaan, kuulla, kansa, hyvältä, tuossa, olikin, kerrotaan, merkitystä, vanhan, nimenomaan
+   END-only top 12: kommentti, suositella, kommentit, kirjoittaja, blogin, kommentoi, ps, hauska, lähetä, lukija, kiva, kysymyksiä
+
+-- HI  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 298 | pervasive(3/3) 118 (40%) | partial(2/3) 66 | position-specific(1/3) 114
+   pervasive also in full-doc list: 78/118 (66%)
+   PERVASIVE top 25: ohjeet, sekoita, vinkkejä, dl, g, kannattaa, ohje, minuuttia, muista, mikäli, käytä, vaikkapa, ohjeita, löydät, valitse, aloita, laita, tee, vaiheessa, suolaa, syytä, lue, tl, muistaa, lisää
+   BEGINNING-only top 12: artikkelissa, tällä, selvittää, läpi, oma, tietää, tapa, pois, tehdä, olet, tämän, tärkeä
+   MIDDLE-only top 12: käytännössä, minuutin, aluksi, hakea, vaihe, alussa, onnistuu, ollessa, kiinnitä, kyseessä, saavat, käy
+   END-only top 12: leikkaa, tutustu, löytyvät, kokeile, lisätietoja, kerro, paista, huomioida, ruokaa, seuraavan, ilmoittaa, valmistaa
+
+-- IP  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 276 | pervasive(3/3) 139 (50%) | partial(2/3) 46 | position-specific(1/3) 91
+   pervasive also in full-doc list: 81/139 (58%)
+   PERVASIVE top 25: kysy, tutustu, asiakkaan, löydät, tarjoamme, hinta, suomalainen, saadaan, tervetuloa, tuote, soveltuu, euroa, teemme, ansiosta, ratkaisu, asiakas, yhteyttä, löytyvät, valmistettu, varustettu, vaikkapa, kokemus, suomen, asiakaspalvelu, suomalaisten
+   BEGINNING-only top 12: sijaitseva, vaihtoehdon, hotelli, kerromme, käytämme, oletko, yhdistyvät, materiaalit, upeat, vastaa, matka, palvelee
+   MIDDLE-only top 12: asiakkaiden, uutta, käyttämällä, palvelun, kestävä, erikseen, bonus, mahdollista, kunnossa, oleva, helppo, tarjoamaan
+   END-only top 12: kanssamme, helsingissä, ammattilainen, asiakkaillemme, mieltä, lisätietoa, asiakkaidemme, puh, suomeen, yrityksesi, erikoistunut, huom
+
+-- MT  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 286 | pervasive(3/3) 133 (47%) | partial(2/3) 48 | position-specific(1/3) 105
+   pervasive also in full-doc list: 80/133 (60%)
+   PERVASIVE top 25: ilmoitus, yleens, kumppani, sovellus, valikoima, kokemus, pelejä, suunnitelma, pelit, tuhansia, yhteys, kokemusta, tuotteet, tietojen, lopettaa, miehiä, tuotteiden, asiantuntija, ominaisuuksia, ikäinen, vuotias, nopeus, suoritetaan, vaihtelee, tumblr
+   BEGINNING-only top 12: osoite, merkkejä, sarjakuva, suurta, elää, kaupunki, talo, xvideos, kuva, club, ruokaa, kieli
+   MIDDLE-only top 12: turvallisuus, suosituin, dollaria, bonus, muoto, asiakkaille, suuria, vahvistaa, minuutin, hallita, henkilö, lisätä
+   END-only top 12: valikoiman, palveluiden, kyky, mahdollisuudet, ssa, tekniikka, ohjelman, teidän, tietokoneen, arvostelu, mobile, sivu
+
+-- SP  (stable per segment: 21/37/32)
+   union 38 | pervasive(3/3) 21 (55%) | partial(2/3) 10 | position-specific(1/3) 7
+   pervasive also in full-doc list: 19/21 (90%)
+   PERVASIVE top 25: miten, olen, mitä, nyt, niin, on, paljon, kanssa, kun, oli, että, ei, myös, ovat, joka, se, ja, mutta, tai, <s>, </s>
+   BEGINNING-only top 12: 
+   MIDDLE-only top 12: esimerkiksi, sitten, aina, jos, hyvin, sitä
+   END-only top 12: en
+
+-- ID  (stable per segment: 194/200/200)
+   union 375 | pervasive(3/3) 56 (15%) | partial(2/3) 107 | position-specific(1/3) 212
+   pervasive also in full-doc list: 56/56 (100%)
+   PERVASIVE top 25: kiitos, hei, tuossa, mieltä, minulla, tosiaan, juttu, d, takia, varmaan, mielestäni, tuon, asiasta, muuten, verran, kyllä, tiedä, jne, meillä, tiedän, ainakaan, onko, esim, itse, oikeasti
+   BEGINNING-only top 12: tähän, minun, vuotta, täällä, lisäksi, tuli, silloin, viime, heti, tullut, jälkeen, olin
+   MIDDLE-only top 12: tulisi, tms, kautta, hetkellä, kannata, piti, mihin, sinä, syystä, tietysti, jonkun, suhteen
+   END-only top 12: viestiä, haluaisin, moikka, kysyä, moi, muistaakseni, aiheesta, toivon, lähetä, lienee, sentään, ihania
+
+-- LY: SKIPPED (missing: -, empty: ['beginning', 'middle', 'end'])
+
+==============================================================================
+### FR
+==============================================================================
+
+-- IN  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 298 | pervasive(3/3) 118 (40%) | partial(2/3) 66 | position-specific(1/3) 114
+   pervasive also in full-doc list: 63/118 (53%)
+   PERVASIVE top 25: étude, organisme, espèces, personnage, article, missions, l’étude, appelée, document, caractéristiques, patients, actif, associée, française, associé, questions, actifs, identifier, chimiques, intérêt, intérêts, associées, études, établissement, évolution
+   BEGINNING-only top 12: née, l’organisme, agit, appareil, chimique, appelés, appelées, trouverez, présentation, table, originaire, revue
+   MIDDLE-only top 12: opération, extérieur, norme, cerveau, indiqué, contrairement, mètres, test, paramètres, éléments, réalisées, représentation
+   END-only top 12: prenant, oui, notes, essentiels, références, source, conclusion, résumé, consultez, améliorer, mention, science
+
+-- NA  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 271 | pervasive(3/3) 139 (51%) | partial(2/3) 51 | position-specific(1/3) 81
+   pervasive also in full-doc list: 71/139 (51%)
+   PERVASIVE top 25: blog, souligne, jeudi, communiqué, interview, explique, expliqué, annoncé, déclare, mercredi, vendredi, photos, photo, lundi, précise, ajoute, covid-19, coronavirus, annonce, mardi, étude, indiqué, prévoit, compétition, opération
+   BEGINNING-only top 12: organise, news, post, accueilli, exposition, spectateurs, ouvre, profite, l’annonce, artiste, déroulée, parisienne
+   MIDDLE-only top 12: acheter, musée, l’objectif, souhaité, l'entreprise, spécialiste, appareils, spectacle, dr, effet, chanson, peinture
+   END-only top 12: espère, thierry, conclut, remercier, emplois, ailleurs, document, auteur, professeur, champion, directrice, publication
+
+-- OP  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 285 | pervasive(3/3) 124 (44%) | partial(2/3) 67 | position-specific(1/3) 94
+   pervasive also in full-doc list: 57/124 (46%)
+   PERVASIVE top 25: album, avis, blog, roman, commentaire, commentaires, recommande, série, message, critiques, excellent, critique, film, dommage, cinéma, chrétienne, vérité, épisode, l’auteur, intérêts, scénario, acteurs, acheter, jésus, chrétiens
+   BEGINNING-only top 12: croire, marque, propose, vais, joueurs, sérieux, parle, utile, textes, joie, contrairement, ancien
+   MIDDLE-only top 12: écran, communauté, mauvaises, logique, style, meilleur, spectacle, raconte, contraire, succès, clair, histoires
+   END-only top 12: conseille, l'auteur, étude, avantage, écouter, témoignage, avenir, apprécié, facebook, approche, dimension, améliorer
+
+-- HI  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 314 | pervasive(3/3) 97 (31%) | partial(2/3) 92 | position-specific(1/3) 125
+   pervasive also in full-doc list: 60/97 (62%)
+   PERVASIVE top 25: recette, article, conseils, procéder, ingrédients, voici, utilisez, méthode, étape, recommandé, guide, faut, consulter, trouverez, faites, installer, faudra, demander, questions, attention, ci-dessous, informations, d’abord, comment, prenez
+   BEGINNING-only top 12: modifier, allons, ici, éléments, permet, connaître, correctement, lors, fonction, quelques, suite, généralement
+   MIDDLE-only top 12: cm, remplir, jouer, soyez, faisant, adapté, section, général, lequel, repas, contient, l’utilisation
+   END-only top 12: recommandons, conseil, n'oubliez, formulaire, aidera, alimentation, obligatoire, commentaires, mesures, mettez, recommandations, travaux
+
+-- IP  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 279 | pervasive(3/3) 129 (46%) | partial(2/3) 63 | position-specific(1/3) 87
+   pervasive also in full-doc list: 55/129 (43%)
+   PERVASIVE top 25: ouvrage, proposons, exposition, découvrez, avantages, contactez-nous, roman, retrouvez, accompagnement, contacter, édition, accompagne, euros, agence, artisans, n’hésitez, accueille, techniciens, l’entreprise, n'hésitez, propose, boutique, marque, fabriqués, contactez
+   BEGINNING-only top 12: auteur, lecteurs, innovant, accueil, article, innovants, bienvenue, invitons, paradis, l’esthétique, l’intervention, incroyable
+   MIDDLE-only top 12: fabriquées, événement, l’avantage, ingrédients, l’équipe, personnalisées, entreprises, talent, assurent, utilisation, énergétique, formule
+   END-only top 12: newsletter, acteur, logo, commentaire, l’agence, témoignages, l’opportunité, spectacles, dédiée, promo, habitation, disposons
+
+-- MT  (stable per segment: 200/200/200  [ALL AT 200 CAP])
+   union 287 | pervasive(3/3) 130 (45%) | partial(2/3) 53 | position-specific(1/3) 104
+   pervasive also in full-doc list: 73/130 (56%)
+   PERVASIVE top 25: utilisateur, fonctionnalité, avantage, tenant, appareil, website, appareils, utilisation, objectif, emploi, amoureuse, caractéristiques, améliorer, dessous, utilise, utilisez, fonctionnalités, âge, inscrire, agence, ado, envoyer, atteindre, inscription, amour
+   BEGINNING-only top 12: étoiles, confortable, sentir, décoration, note, telecharger, maison, population, basé, essentiel, excellente, électronique
+   MIDDLE-only top 12: ressources, consommateurs, efficace, professionnelle, description, meetic, sexuelle, moyen, tinder, viagra, windows, complètement
+   END-only top 12: alimentation, more, achats, assurance, efficacité, microgaming, écran, exercice, privée, augmentation, individu, promo
+
+-- SP  (stable per segment: 141/153/143)
+   union 167 | pervasive(3/3) 127 (76%) | partial(2/3) 16 | position-specific(1/3) 24
+   pervasive also in full-doc list: 96/127 (76%)
+   PERVASIVE top 25: oui, comment, question, votre, quel, projet, ans, avez, premier, france, notamment, cet, travailler, exemple, j’ai, dire, suis, me, aujourd’hui, avons, moi, depuis, pense, mon, vous
+   BEGINNING-only top 12: interview, questions, directeur, président, politique, pendant, vie
+   MIDDLE-only top 12: vos, non, rôle, tu, façon, trois, autres, pouvoir, mes, d’être, toute
+   END-only top 12: projets, quels, niveau, mettre, personnes, sera
+
+-- ID  (stable per segment: 83/155/200)
+   union 211 | pervasive(3/3) 76 (36%) | partial(2/3) 75 | position-specific(1/3) 60
+   pervasive also in full-doc list: 73/76 (96%)
+   PERVASIVE top 25: question, bonjour, merci, mon, j’ai, j'ai, me, suis, par, depuis, voir, donc, aussi, faut, après, alors, tu, bon, peu, même, moi, ça, c'est, ma, fait
+   BEGINNING-only top 12: 
+   MIDDLE-only top 12: aux, va, leur, sa
+   END-only top 12: forum, répondre, sujet, avis, semble, effet, plutôt, sinon, ta, france, tes, avait
+
+-- LY: SKIPPED (missing: -, empty: ['beginning', 'middle', 'end'])
+
+
+==============================================================================
+### SUMMARY
+==============================================================================
+lang  reg   beg  mid  end  perv     %  inFT cap
+en    IN    200  200  200   120    40    65 Y
+en    NA    200  200  200   120    42    86 Y
+en    OP    200  200  200   131    47    78 Y
+en    HI    200  200  200    98    30    64 Y
+en    IP    200  200  200   120    41    84 Y
+en    MT    200  200  200   137    50    87 Y
+en    SP    159  195  186   150    73   125 .
+en    ID    105  200  200    45    15    45 .
+en    LY      0    0    0     0     0     0 .
+fi    IN    200  200  200    93    29    55 Y
+fi    NA    200  200  200   119    40    53 Y
+fi    OP    200  200  200   123    44    55 Y
+fi    HI    200  200  200   118    40    78 Y
+fi    IP    200  200  200   139    50    81 Y
+fi    MT    200  200  200   133    47    80 Y
+fi    SP     21   37   32    21    55    19 .
+fi    ID    194  200  200    56    15    56 .
+fi    LY      0    0    0     0     0     0 .
+fr    IN    200  200  200   118    40    63 Y
+fr    NA    200  200  200   139    51    71 Y
+fr    OP    200  200  200   124    44    57 Y
+fr    HI    200  200  200    97    31    60 Y
+fr    IP    200  200  200   129    46    55 Y
+fr    MT    200  200  200   130    45    73 Y
+fr    SP    141  153  143   127    76    96 .
+fr    ID     83  155  200    76    36    73 .
+fr    LY      0    0    0     0     0     0 .
+
+en: mean pervasive share = 42% over 8 registers; mean full-doc confirmation = 71%
+fi: mean pervasive share = 40% over 8 registers; mean full-doc confirmation = 65%
+fr: mean pervasive share = 46% over 8 registers; mean full-doc confirmation = 60%

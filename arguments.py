@@ -80,6 +80,8 @@ def argparser():
                     default=BATCH_SIZE, help='Batch size for training.')
     ap.add_argument('--int_batch_size', metavar='INT', type=int, default=INT_BS,
                     help='Batch size for integrated gradients (explanation). DOES NOT WORK!')
+    ap.add_argument('--n_steps', metavar='INT', type=int, default=50,
+                    help='Number of interpolation steps for Integrated Gradients. Lower = faster, slightly less accurate.')
     ap.add_argument('--epochs', metavar='INT', type=int, default=TRAIN_EPOCHS,
                     help='Number of training epochs.')
     ap.add_argument('--lr', '--learning_rate', metavar='FLOAT', type=float,

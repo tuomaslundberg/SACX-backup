@@ -1,6 +1,5 @@
 #!/bin/bash
 #SBATCH --job-name=ext_kws
-#SBATCH --account=project_462000353
 #SBATCH --time=3:00:00
 #SBATCH --partition=small-g
 #SBATCH --cpus-per-task=2
@@ -10,6 +9,7 @@
 #SBATCH --ntasks-per-node=1
 #SBATCH -o logs/%j.out
 #SBATCH -e logs/%j.err
+source ~/lumi-env.sh
 
 rm -f logs/current.err
 rm -f logs/current.out
